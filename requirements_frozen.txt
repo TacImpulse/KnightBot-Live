@@ -112,7 +112,7 @@ nv-one-logger-core==2.3.1
 nv-one-logger-pytorch-lightning-integration==2.3.1
 nv-one-logger-training-telemetry==2.3.1
 omegaconf==2.3.0
-onnx==1.20.1
+onnx==1.21.0
 onnxruntime==1.20.1
 onnxruntime-gpu==1.23.2
 optuna==4.7.0
