@@ -195,7 +195,7 @@ torchmetrics==1.8.2
 torchvision==0.25.0.dev20260123+cu128
 tqdm==4.67.1
 traitlets==5.14.3
-transformers==4.53.3
+transformers==5.0.0rc3
 typeguard==4.4.4
 typer==0.21.1
 types-protobuf==4.25.0.20240417
