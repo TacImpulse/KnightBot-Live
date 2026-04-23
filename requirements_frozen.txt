@@ -122,7 +122,7 @@ pandas==3.0.0
 parso==0.8.5
 peft==0.18.1
 pillow==11.1.0
-pipecat-ai==0.0.54
+pipecat-ai==0.0.94
 platformdirs==4.5.1
 pooch==1.8.2
 portalocker==3.2.0
